@@ -189,11 +189,14 @@ Jump to [Staff](#Staff-and-PhD-Students), [Students](#Undergraduate-Students), [
 
 <div class="row">
 
-<div class="col-sm-4 clearfix">
+<div class="clearfix">
 <h4>Former Members</h4>
 {% for member in site.data.alumni_members %}
 {{ member.name }}
 {% endfor %}
+
+</div>
+
 </div>
 
 ## Former visitors, BSc/ MSc students
