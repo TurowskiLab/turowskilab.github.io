@@ -52,6 +52,7 @@ Culturing and genetic manipulations including CRISPR-based approches.
 - Cell lines: K562, A549, HeLa, Caco-2, Calu-1, LR7
 - Mouse embrionic stem cells (mESC)
 - Budding yeast (<i>Saccharomyces cerevisiae</i>)
+- Mouse (<i>Mus musculus</i>)
 <br/>
 
 ----
@@ -106,4 +107,5 @@ Culturing and genetic manipulations including CRISPR-based approches.
 We also develope in-house tools, some of them are already publicly availible:
 
 - [**trxtools**](https://github.com/TurowskiLab/trxtools) tools. Package of python tools facilitating bioinformatic analysis of RNA and nascent RNA sequencing data. Check [documentation](https://turowskilab.github.io/trxtools/) for details.
+- [**SplicEx**](https://splicex.ibb.waw.pl/) Web Server. An easy to use computational pipeline that identifies, and functionally characterizes, alternative splicing events.
 - Mathematical model of [**RNAP**](https://bitbucket.org/bdgoddard/rnap_public/). MATLAB code simulating kinetics of RNA polymerase I published in [Turowski](https://doi.org/10.1016/j.molcel.2020.06.002) et al 2020 Molecular Cell paper.

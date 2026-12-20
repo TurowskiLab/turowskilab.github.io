@@ -1,4 +1,13 @@
 
+- title: "Translational regulation of Sf1 integrates alternative splicing and hematopoietic stem cell fate"
+  image:
+  description:
+  authors: P1.	Liudkovska V, Ciołek M, Grygorowicz D, Kumari A, Binias S, Mikołajczyk J, Lenkiewicz AM, Konturek-Cieśla A, Szade A, Wojtas B, Serwa R, Turowski TW, Bryder D, Szade K, Cieśla M
+  link:
+    url: https://doi.org/10.1182/blood.2025032484
+    display: Blood 148(11):1394-1408 (2026) 
+  highlight: 0
+
 - title: "Multiple mechanisms of termination modulate the dynamics of RNAPI transcription"
   image: RNAPI_termination.png
   description: In this work we uncovered multiple mechanisms contributing to RNAPI transcription termination, including road-block termination, end-nucleolytic cleavage, and Rat1 torpedo termination.

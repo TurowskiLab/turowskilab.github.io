@@ -24,18 +24,6 @@
   scholar:
   twitter:
 
-- name: Ahmed Eisa Elhag
-  photo: ahmedee.jpeg
-  info: Postdoc
-  email: aelhag@ibb.waw.pl
-  number_educ: 2
-  education1: PhD, Ondokuz Mayıs Üniversitesi, Turkey
-  education2: MSc Veterinary, University of Khartoum, Sudan
-  orcid: 0000-0002-0738-1825
-  github: 
-  scholar:
-  twitter:
-
 - name: Mohammed Ameen Kollaran
   photo: amkol.jpg
   info: Postdoc
@@ -71,6 +59,17 @@
   scholar:
   twitter:
 
+- name: Parisa Malakouti
+  photo: parmal.jpg
+  info: PhD student, started Mar 2025
+  email: pmalakouti@imdik.pan.pl
+  number_educ: 1
+  education1: Graduated from <a href="https://www.muk.ac.ir/">Kurdistan University of Medical Sciences</a>
+  orcid: 0009-0007-7068-1234
+  github:
+  scholar: FvfFEyIAAAAJ
+  twitter:
+
 - name: Partha Panda
   photo: parpan.jpg
   info: PhD student, started Mar 2025
@@ -82,13 +81,13 @@
   scholar:
   twitter:
 
-- name: Parisa Malakouti
-  photo: parmal.jpg
-  info: PhD student, started Mar 2025
-  email: pmalakouti@imdik.pan.pl
+- name: Anna Badora
+  photo: annbad.jpg
+  info: PhD student, started Oct 2025
+  email: abadora@ibb.waw.pl
   number_educ: 1
-  education1: Graduated from <a href="https://www.muk.ac.ir/">Kurdistan University of Medical Sciences</a>
-  orcid: 0009-0007-7068-1234
-  github:
-  scholar: FvfFEyIAAAAJ
+  education1: B. Sc. in Molecular Biology from <a href="https://www.st-andrews.ac.uk/">St Andrews University</a>
+  orcid: 0009-0003-9256-040X
+  github: 
+  scholar:
   twitter:

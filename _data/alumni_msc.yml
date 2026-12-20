@@ -1,1 +1,7 @@
-# - name: Be the first!
+
+- name: Anna Mrozek
+  photo: annmro.jpg
+  info: MSc student
+  email: 
+  number_educ: 1
+  education1: University of Warsaw

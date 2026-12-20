@@ -6,7 +6,11 @@ permalink: /pictures/
 ---
 
 # Pictures
-Jump to: [Social](#social), [Trips](#trips), [Outreach](#outreach), [Lab](#lab), [Openinig](#lab-openinig),
+Jump to: [Retreats](#retreats), [Social](#social), [Trips](#trips), [Outreach](#outreach), [Lab](#lab), [Openinig](#lab-openinig),
+
+## Retreats
+
+{% include gallery.html folder="retreats" %}
 
 ## Social
 

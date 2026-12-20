@@ -13,3 +13,15 @@
   email: 
   number_educ: 1
   education1: PhD in medical biology 2022, Medical University of Lublin
+
+- name: Ahmed Eisa Elhag
+  photo: ahmedee.jpeg
+  duration: In the Turowski Lab 2023 - 2026
+  info: Postdoc
+  number_educ: 1
+  education1: PhD, Ondokuz Mayıs Üniversitesi, Turkey
+  # education2: MSc Veterinary, University of Khartoum, Sudan
+  # orcid: 0000-0002-0738-1825
+  # github: 
+  # scholar:
+  # twitter:
