@@ -187,7 +187,7 @@ Jump to [Staff](#Staff-and-PhD-Students), [Students](#Undergraduate-Students), [
 </div>
 {% endif %}
 
-<!-- ## Former visitors, BSc/ MSc students
+## Former visitors, BSc/ MSc students
 <div class="row">
 
 <div class="col-sm-4 clearfix">
@@ -211,4 +211,4 @@ Jump to [Staff](#Staff-and-PhD-Students), [Students](#Undergraduate-Students), [
 {% endfor %}
 </div>
 
-</div> -->
+</div>
