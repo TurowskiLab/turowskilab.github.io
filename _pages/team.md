@@ -154,9 +154,9 @@ Jump to [Staff](#Staff-and-PhD-Students), [Students](#Undergraduate-Students), [
 {% endif %}
 
 
-## Alumni
+## Lab Alumni
 
-{% assign number_printed = 0 %}
+<!-- {% assign number_printed = 0 %}
 {% for member in site.data.alumni_members %}
 
 {% assign even_odd = number_printed | modulo: 2 %}
@@ -185,7 +185,16 @@ Jump to [Staff](#Staff-and-PhD-Students), [Students](#Undergraduate-Students), [
 {% assign even_odd = number_printed | modulo: 2 %}
 {% if even_odd == 1 %}
 </div>
-{% endif %}
+{% endif %} -->
+
+<div class="row">
+
+<div class="col-sm-4 clearfix">
+<h4>Former Members</h4>
+{% for member in site.data.alumni_members %}
+{{ member.name }}
+{% endfor %}
+</div>
 
 ## Former visitors, BSc/ MSc students
 <div class="row">
